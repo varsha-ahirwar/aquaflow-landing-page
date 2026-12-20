@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AquaFlow Monitor — Smart Water Supply &amp; Leak Alerts</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="logo">AquaFlow Monitor</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <nav class="nav-menu" id="navMenu">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#contact" class="btn btn-small">Request Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Campus &amp; Housing Utility Platform</p>
+            <h1>Track water supply and catch pipe leaks before tanks run dry.</h1>
+            <p class="lead">
+              AquaFlow Monitor helps facility teams log valve schedules, spot abnormal pressure
+              drops, and resolve resident complaints from one clear view.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn">Book a Walkthrough</a>
+              <a href="#features" class="btn btn-outline">See Capabilities</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <svg
+              viewBox="0 0 640 420"
+              role="img"
+              aria-label="Water distribution pressure summary diagram"
+            >
+              <rect width="640" height="420" rx="20" fill="#132238" />
+              <rect x="32" y="32" width="576" height="64" rx="12" fill="#1d3557" />
+              <circle cx="70" cy="64" r="10" fill="#38bdf8" />
+              <rect x="96" y="54" width="180" height="20" rx="6" fill="#e2e8f0" />
+              <rect x="460" y="50" width="120" height="28" rx="14" fill="#0ea5e9" />
+
+              <rect x="32" y="120" width="180" height="118" rx="14" fill="#182c47" />
+              <rect x="230" y="120" width="180" height="118" rx="14" fill="#182c47" />
+              <rect x="428" y="120" width="180" height="118" rx="14" fill="#182c47" />
+
+              <rect x="52" y="144" width="96" height="14" rx="5" fill="#94a3b8" />
+              <rect x="52" y="174" width="126" height="32" rx="6" fill="#f8fafc" />
+
+              <rect x="250" y="144" width="108" height="14" rx="5" fill="#94a3b8" />
+              <rect x="250" y="174" width="94" height="32" rx="6" fill="#38bdf8" />
+
+              <rect x="448" y="144" width="110" height="14" rx="5" fill="#94a3b8" />
+              <rect x="448" y="174" width="84" height="32" rx="6" fill="#4ade80" />
+
+              <rect x="32" y="262" width="576" height="126" rx="14" fill="#182c47" />
+              <path
+                d="M64 350 L150 326 L236 334 L322 298 L408 312 L494 286 L576 302"
+                fill="none"
+                stroke="#38bdf8"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2>Built for Daily Operations</h2>
+          <p class="section-intro">
+            Practical tools for ward engineers, hostel wardens, and apartment associations.
+          </p>
+          <div class="cards-grid">
+            <article class="card">
+              <h3>Zone-Wise Supply Logs</h3>
+              <p>Record morning and evening pumping windows with clear start and cutoff timestamps.</p>
+            </article>
+            <article class="card">
+              <h3>Early Leak Triage</h3>
+              <p>Flag overnight flow spikes so maintenance crews inspect specific risers first.</p>
+            </article>
+            <article class="card">
+              <h3>Complaint Resolution</h3>
+              <p>Track low-pressure tickets from submission to valve repair without scattered chats.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section section-alt">
+        <div class="container">
+          <h2>How Rollout Works</h2>
+          <ol class="steps-list">
+            <li>
+              <strong>Map your zones:</strong> Group overhead tanks, main valves, and blocks into
+              named sectors.
+            </li>
+            <li>
+              <strong>Import meter readings:</strong> Sync daily flow entries or upload CSV logs in
+              seconds.
+            </li>
+            <li>
+              <strong>Dispatch crews faster:</strong> Share shift summaries with plumbers and
+              property managers.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact-box">
+          <div>
+            <h2>Start a Pilot</h2>
+            <p>
+              Leave your work email to receive a sample deployment checklist and schedule a
+              15-minute setup call.
+            </p>
+          </div>
+          <form class="pilot-form" id="pilotForm">
+            <label for="workEmail" class="sr-only">Work email</label>
+            <input
+              id="workEmail"
+              type="email"
+              placeholder="operations@example.org"
+              required
+            />
+            <button type="submit" class="btn">Get Checklist</button>
+          </form>
+          <p class="form-feedback" id="formFeedback" role="status"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>AquaFlow Monitor · Utility Operations</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
